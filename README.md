@@ -1,18 +1,62 @@
-# 💫 About Me:
-# Hi, I'm Hussein 👋<br><br>**AI Engineer & Backend Software Engineer** | Computer Science @ Ain Shams University | Class of 2027<br><br>I build backend systems, data pipelines and AI-powered applications, from REST APIs to stateful multi-agent workflows.<br><br>### 🚀 Currently<br>- Working on **Clinova**, our graduation project: an AI-powered multi-agent smart clinic platform (team of 6)<br>- Deepening my Spring Boot and backend skills<br><br>### 🛠️ Tech Stack<br>- **Languages:** Java, Python, C++, C#, SQL<br>- **Backend:** Spring Boot, JPA/Hibernate, FastAPI, REST APIs<br>- **AI/ML:** LangGraph, LlamaIndex, RAG, Scikit-learn, Pandas, NumPy<br>- **Data & Databases:** SQL Server, Oracle, MySQL, MongoDB, Apache Airflow<br>- **Tools & Cloud:** Docker, Git, Linux, Postman, foundational AWS<br><br>### 📌 Highlights<br>- **Autonomous IT Helpdesk Agent:** LangGraph and RAG with human-in-the-loop approval<br>- **Job Portal** *(course project, in progress)*: RESTful backend with Spring Boot, Spring Data JPA, MySQL and Docker<br>- **Weather Data Pipeline:** Airflow, Python and SQL Server<br>- **OS Page Fault Handling:** Optimal and CLOCK page replacement algorithms<br>- **Obesity Risk Prediction:** logistic regression from scratch, benchmarked against other models<br>- **Icy Tower:** C++/SFML game, 1st place in the Structured Programming Contest 🏆<br><br>### 🤝 Open to<br>**AI Engineer** and **Software Engineer (Backend)** opportunities.<br><br>📫 [LinkedIn](https://linkedin.com/in/hussein-yahia32)
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Hussein%20Elnemr&fontSize=50&fontColor=ffffff&fontAlignY=38" width="100%" alt="Hussein Elnemr"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/hussein-yahia32) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hussien.elnemr@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=AI+Engineer;Backend+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python" alt="AI Engineer and Backend Software Engineer"/>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hussein145&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=hussein145&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hussein145&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/hussein-yahia32)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussien.elnemr@gmail.com)
+
+**📍 Cairo, Egypt  •  🎓 Ain Shams University, Class of 2027  •  GPA 3.7/4.0**
+
+**🟢 Open to AI Engineer and Backend Software Engineer opportunities**
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=hussein145&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I build **backend systems, data pipelines and AI-powered applications**, from REST APIs to stateful multi-agent workflows.
+
+- 🔭 Working on **Clinova**, an AI-powered multi-agent smart clinic platform (graduation project, team of 6)
+- 🌱 Deepening my **Spring Boot** and backend skills
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,cs,spring,hibernate,fastapi,mysql,mongodb,sklearn,docker,aws,git,github,linux,postman&perline=8" alt="Java, Python, C++, C#, Spring, Hibernate, FastAPI, MySQL, MongoDB, scikit-learn, Docker, AWS, Git, GitHub, Linux, Postman"/>
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6E40C9?style=flat-square)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square)
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| 🤖 **Autonomous IT Helpdesk Agent** | Classifies tickets and drafts resolutions, with human approval | LangGraph, LlamaIndex, FastAPI |
+| 💼 **Job Portal** *(course project, in progress)* | RESTful backend with validation and exception handling | Spring Boot, JPA, MySQL, Docker |
+| 🌦️ **Weather Data Pipeline** | Automated collection and storage of weather data | Airflow, Python, SQL Server |
+| 🧠 **Obesity Risk Prediction** | Logistic regression from scratch, 90%+ accuracy | Python, ML |
+| ⚙️ **OS Page Fault Handling** | Optimal and CLOCK replacement algorithms | Operating Systems |
+
+## 💼 Experience
+
+- **AI Engineer Trainee**, Kayfa Academy *(Jul – Aug 2026)*
+- **Data Engineering Intern**, Digital Egypt Pioneers Initiative *(Jul – Dec 2025)*
+- **Manual Testing Engineer Intern**, ITWorx Education *(Aug – Sep 2024)*
+- **Machine Learning Summer Training**, Ain Shams University *(Aug – Sep 2024)*
+
+## 🏆 Achievement
+
+**1st Place, Structured Programming Contest** for building *Icy Tower*, a 2D game in C++ and SFML.
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt=""/>
+</div>
