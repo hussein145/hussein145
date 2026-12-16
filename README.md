@@ -1,23 +1,23 @@
 <div align="center">
 
-# Hi, I'm Hussein Elnemr
+# 👋 Hi, I'm Hussein Elnemr
 
 ### AI Engineer & Backend Software Engineer
 
 </div>
 
-## About Me
+## 💫 About Me
 
 I'm a Computer Science student at Ain Shams University, graduating in 2027. I enjoy turning ideas into working software, especially backend systems and AI-powered applications.
 
 **I'm looking for internships in AI Engineering and Backend Development.**
 
-## Socials
+## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/hussein-yahia32)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussien.elnemr@gmail.com)
 
-## Tech Stack
+## 💻 Tech Stack
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -43,4 +43,21 @@ I'm a Computer Science student at Ain Shams University, graduating in 2027. I en
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pand
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Trello](https://img.shields.io/badge/Trello-026AA7?style=for-the-badge&logo=trello&logoColor=white)
+
+## 🚀 Projects
+
+- **Autonomous IT Helpdesk Agent:** multi-agent ticket resolution with human approval
+- **Clinova:** AI-powered smart clinic platform (graduation project, in progress)
+- **Weather Data Pipeline:** automated ETL with Airflow and SQL Server
+- **Icy Tower:** C++ game, 1st place in a university programming contest
